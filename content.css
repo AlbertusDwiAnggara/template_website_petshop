@@ -1,0 +1,580 @@
+/* =============================================
+   CONTENT PAGE STYLES - content.css
+   Dedicated stylesheet for content.html
+   Demonstrates Flexbox and CSS Grid layouts
+   ============================================= */
+
+/* CSS Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #fafafa;
+}
+
+/* =============================================
+   HEADER STYLES
+   ============================================= */
+.main-header {
+    background: linear-gradient(135deg, #2d5a27 0%, #4a7c43 100%);
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.logo-icon {
+    font-size: 2.5rem;
+}
+
+.logo h1 {
+    color: #fff;
+    font-size: 1.75rem;
+    font-weight: 700;
+}
+
+.main-nav ul {
+    display: flex;
+    list-style: none;
+    gap: 0.5rem;
+}
+
+.main-nav a {
+    color: #fff;
+    text-decoration: none;
+    padding: 0.75rem 1.25rem;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+/* =============================================
+   PAGE TITLE SECTION
+   ============================================= */
+.page-title {
+    background: linear-gradient(135deg, #f0f7ef 0%, #e8f5e6 100%);
+    padding: 3rem 2rem;
+    text-align: center;
+}
+
+.page-title h2 {
+    color: #2d5a27;
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.page-title p {
+    color: #666;
+    font-size: 1.2rem;
+}
+
+/* =============================================
+   SERVICES SECTION - FLEXBOX LAYOUT
+   ============================================= */
+.services-section {
+    padding: 4rem 2rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.services-section h2 {
+    text-align: center;
+    color: #2d5a27;
+    font-size: 2rem;
+    margin-bottom: 2.5rem;
+}
+
+/* Flexbox Container for Services */
+.services-flex-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+}
+
+/* Service Card Styles */
+.service-card {
+    flex: 1 1 300px;
+    max-width: 350px;
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.service-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.service-info {
+    padding: 1.5rem;
+}
+
+.service-info h3 {
+    color: #2d5a27;
+    font-size: 1.3rem;
+    margin-bottom: 0.75rem;
+}
+
+.service-info p {
+    color: #666;
+    margin-bottom: 1rem;
+    font-size: 0.95rem;
+}
+
+/* Internal Link Styling */
+.learn-more {
+    display: inline-block;
+    color: #4a7c43;
+    text-decoration: none;
+    font-weight: 600;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.3s ease;
+}
+
+.learn-more:hover {
+    border-bottom-color: #4a7c43;
+}
+
+/* =============================================
+   PRODUCTS SECTION - CSS GRID LAYOUT
+   ============================================= */
+.products-section {
+    background-color: #f0f7ef;
+    padding: 4rem 2rem;
+}
+
+.products-section h2 {
+    text-align: center;
+    color: #2d5a27;
+    font-size: 2rem;
+    margin-bottom: 2.5rem;
+}
+
+/* CSS Grid Container for Products */
+.products-grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Featured Product spans 2 columns on larger screens */
+.product-card.featured {
+    grid-column: span 1;
+}
+
+@media (min-width: 768px) {
+    .products-grid-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .product-card.featured {
+        grid-column: span 1;
+        grid-row: span 1;
+    }
+}
+
+/* Product Card Styles */
+.product-card {
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+    position: relative;
+    text-align: center;
+    padding-bottom: 1.5rem;
+}
+
+.product-card:hover {
+    transform: scale(1.05);
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.product-card h3 {
+    padding: 1rem 1rem 0.5rem;
+    color: #333;
+    font-size: 1.1rem;
+}
+
+.product-card .price {
+    color: #2d5a27;
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+/* Badge for Featured Product */
+.badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: linear-gradient(135deg, #e74c3c, #c0392b);
+    color: #fff;
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+/* =============================================
+   LISTS SECTION
+   ============================================= */
+.lists-section {
+    padding: 4rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.lists-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+}
+
+.list-card {
+    flex: 1 1 400px;
+    max-width: 500px;
+    background: #fff;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.list-card h3 {
+    color: #2d5a27;
+    margin-bottom: 1.5rem;
+    font-size: 1.3rem;
+    border-bottom: 2px solid #e8f5e6;
+    padding-bottom: 0.75rem;
+}
+
+/* Unordered List Styling */
+.pet-tips-list {
+    list-style: none;
+}
+
+.pet-tips-list li {
+    padding: 0.75rem 0;
+    padding-left: 2rem;
+    position: relative;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.pet-tips-list li:last-child {
+    border-bottom: none;
+}
+
+.pet-tips-list li::before {
+    content: '🐾';
+    position: absolute;
+    left: 0;
+    font-size: 1rem;
+}
+
+/* Ordered List Styling */
+.adoption-steps-list {
+    list-style: none;
+    counter-reset: step-counter;
+}
+
+.adoption-steps-list li {
+    padding: 0.75rem 0;
+    padding-left: 2.5rem;
+    position: relative;
+    border-bottom: 1px solid #f0f0f0;
+    counter-increment: step-counter;
+}
+
+.adoption-steps-list li:last-child {
+    border-bottom: none;
+}
+
+.adoption-steps-list li::before {
+    content: counter(step-counter);
+    position: absolute;
+    left: 0;
+    width: 1.75rem;
+    height: 1.75rem;
+    background: linear-gradient(135deg, #2d5a27 0%, #4a7c43 100%);
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+/* =============================================
+   RESOURCES / EXTERNAL LINKS SECTION
+   ============================================= */
+.resources-section {
+    background-color: #f0f7ef;
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.resources-section h2 {
+    color: #2d5a27;
+    font-size: 2rem;
+    margin-bottom: 0.75rem;
+}
+
+.resources-section > p {
+    color: #666;
+    margin-bottom: 2rem;
+}
+
+.external-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* External Link Button Styling */
+.external-link {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    background: #fff;
+    padding: 1rem 1.5rem;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #333;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.external-link:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    color: #2d5a27;
+}
+
+.link-icon {
+    font-size: 1.5rem;
+}
+
+/* =============================================
+   VIDEO / IFRAME SECTION
+   ============================================= */
+.video-section {
+    padding: 4rem 2rem;
+    text-align: center;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.video-section h2 {
+    color: #2d5a27;
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.video-section > p {
+    color: #666;
+    margin-bottom: 2rem;
+}
+
+/* Responsive iFrame Container */
+.iframe-container {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+    height: 0;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.iframe-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* =============================================
+   DETAILS SECTIONS (for internal links)
+   ============================================= */
+.details-section {
+    background: #fff;
+    margin: 2rem auto;
+    max-width: 900px;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    scroll-margin-top: 100px; /* Offset for sticky header */
+}
+
+.details-section h3 {
+    color: #2d5a27;
+    margin-bottom: 1rem;
+    font-size: 1.4rem;
+}
+
+.details-section p {
+    color: #555;
+    line-height: 1.8;
+}
+
+/* =============================================
+   FOOTER STYLES
+   ============================================= */
+.main-footer {
+    background: linear-gradient(135deg, #1a3a17 0%, #2d5a27 100%);
+    color: #fff;
+    padding: 3rem 2rem 1rem;
+    margin-top: 2rem;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-section h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.footer-section h4 {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+    color: #a8d5a2;
+}
+
+.footer-section p {
+    margin-bottom: 0.5rem;
+    color: #ccc;
+}
+
+.footer-section ul {
+    list-style: none;
+}
+
+.footer-section ul li {
+    margin-bottom: 0.5rem;
+}
+
+.footer-section a {
+    color: #ccc;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-section a:hover {
+    color: #fff;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 1.5rem;
+    color: #999;
+    font-size: 0.9rem;
+}
+
+/* =============================================
+   RESPONSIVE DESIGN
+   ============================================= */
+@media (max-width: 768px) {
+    /* Header responsive */
+    .main-header {
+        flex-direction: column;
+        gap: 1rem;
+        padding: 1rem;
+    }
+
+    .main-nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .main-nav a {
+        padding: 0.5rem 1rem;
+        font-size: 0.9rem;
+    }
+
+    /* Page title responsive */
+    .page-title h2 {
+        font-size: 1.75rem;
+    }
+
+    /* Services responsive */
+    .service-card {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+
+    /* Products grid responsive */
+    .products-grid-container {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    }
+
+    /* Lists responsive */
+    .list-card {
+        flex: 1 1 100%;
+    }
+
+    /* External links responsive */
+    .external-link {
+        flex: 1 1 100%;
+        justify-content: center;
+    }
+
+    /* Footer responsive */
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+}

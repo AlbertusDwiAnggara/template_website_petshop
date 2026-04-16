@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pawsome Pet Shop - Our Services</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐾</text></svg>">
+    <!-- Page-specific CSS -->
+    <link rel="stylesheet" href="content.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="main-header">
+        <div class="logo">
+            <span class="logo-icon">🐾</span>
+            <h1>Pawsome Pet Shop</h1>
+        </div>
+        <!-- Navigation Menu -->
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="content.html" class="active">Our Services</a></li>
+                <li><a href="form.html">Contact Us</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Page Title -->
+        <section class="page-title">
+            <h2>Our Services & Products</h2>
+            <p>Everything your pet needs under one roof</p>
+        </section>
+
+        <!-- Services Section using Flexbox -->
+        <section class="services-section">
+            <h2>Our Professional Services</h2>
+            <div class="services-flex-container">
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?w=400&h=300&fit=crop" alt="Dog being groomed">
+                    <div class="service-info">
+                        <h3>Pet Grooming</h3>
+                        <p>Professional grooming services including bathing, haircuts, nail trimming, and ear cleaning for dogs and cats.</p>
+                        <!-- Internal Link -->
+                        <a href="#grooming-details" class="learn-more">Learn More</a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1628009368231-7bb7cfcb0def?w=400&h=300&fit=crop" alt="Veterinarian examining a pet">
+                    <div class="service-info">
+                        <h3>Veterinary Care</h3>
+                        <p>On-site veterinary clinic offering vaccinations, health check-ups, dental care, and emergency services.</p>
+                        <!-- Internal Link -->
+                        <a href="#vet-details" class="learn-more">Learn More</a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=400&h=300&fit=crop" alt="Dog training session">
+                    <div class="service-info">
+                        <h3>Pet Training</h3>
+                        <p>Certified trainers offering obedience training, behavior modification, and puppy socialization classes.</p>
+                        <!-- Internal Link -->
+                        <a href="#training-details" class="learn-more">Learn More</a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1596854407944-bf87f6fdd49e?w=400&h=300&fit=crop" alt="Pet boarding facility">
+                    <div class="service-info">
+                        <h3>Pet Boarding</h3>
+                        <p>Safe and comfortable boarding facilities with 24/7 supervision, daily exercise, and personalized care.</p>
+                        <!-- Internal Link -->
+                        <a href="#boarding-details" class="learn-more">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section using CSS Grid -->
+        <section class="products-section">
+            <h2>Featured Products</h2>
+            <div class="products-grid-container">
+                <div class="product-card featured">
+                    <span class="badge">Best Seller</span>
+                    <img src="https://images.unsplash.com/photo-1568640347023-a616a30bc3bd?w=400&h=400&fit=crop" alt="Premium dog food">
+                    <h3>Premium Dog Food</h3>
+                    <p class="price">$49.99</p>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1589924691995-400dc9ecc119?w=400&h=400&fit=crop" alt="Cat scratching post">
+                    <h3>Cat Scratching Tower</h3>
+                    <p class="price">$79.99</p>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1535294435445-d7249524ef2e?w=400&h=400&fit=crop" alt="Dog collar">
+                    <h3>Designer Pet Collar</h3>
+                    <p class="price">$24.99</p>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1576201836106-db1758fd1c97?w=400&h=400&fit=crop" alt="Dog toys">
+                    <h3>Interactive Toy Set</h3>
+                    <p class="price">$34.99</p>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?w=400&h=400&fit=crop" alt="Pet bed">
+                    <h3>Cozy Pet Bed</h3>
+                    <p class="price">$59.99</p>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1601758124510-52d02ddb7cbd?w=400&h=400&fit=crop" alt="Fish aquarium">
+                    <h3>Starter Aquarium Kit</h3>
+                    <p class="price">$129.99</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lists Section -->
+        <section class="lists-section">
+            <div class="lists-container">
+                <!-- Unordered List -->
+                <div class="list-card">
+                    <h3>🐕 Pet Care Tips</h3>
+                    <ul class="pet-tips-list">
+                        <li>Provide fresh water daily and keep food bowls clean</li>
+                        <li>Schedule regular veterinary check-ups every 6-12 months</li>
+                        <li>Ensure your pet gets adequate exercise and mental stimulation</li>
+                        <li>Keep up with vaccinations and preventive medications</li>
+                        <li>Groom your pet regularly to maintain coat health</li>
+                        <li>Create a safe and comfortable living environment</li>
+                        <li>Socialize your pet with other animals and people</li>
+                    </ul>
+                </div>
+                <!-- Ordered List -->
+                <div class="list-card">
+                    <h3>📋 Steps to Adopt a Pet</h3>
+                    <ol class="adoption-steps-list">
+                        <li>Research different pet breeds and their requirements</li>
+                        <li>Evaluate your lifestyle and living situation</li>
+                        <li>Visit our adoption center to meet available pets</li>
+                        <li>Complete the adoption application form</li>
+                        <li>Undergo a index assessment (if required)</li>
+                        <li>Pay the adoption fee and complete paperwork</li>
+                        <li>Take your new furry friend index!</li>
+                        <li>Schedule a follow-up visit within 2 weeks</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- External Links Section -->
+        <section class="resources-section">
+            <h2>Helpful Pet Resources</h2>
+            <p>Check out these trusted external resources for more pet care information:</p>
+            <div class="external-links">
+                <!-- External Links -->
+                <a href="https://www.aspca.org/pet-care" target="_blank" rel="noopener noreferrer" class="external-link">
+                    <span class="link-icon">🏥</span>
+                    <span>ASPCA Pet Care</span>
+                </a>
+                <a href="https://www.akc.org/dog-breeds/" target="_blank" rel="noopener noreferrer" class="external-link">
+                    <span class="link-icon">🐕</span>
+                    <span>AKC Dog Breeds</span>
+                </a>
+                <a href="https://www.petmd.com/" target="_blank" rel="noopener noreferrer" class="external-link">
+                    <span class="link-icon">📖</span>
+                    <span>PetMD Health Library</span>
+                </a>
+                <a href="https://www.humanesociety.org/" target="_blank" rel="noopener noreferrer" class="external-link">
+                    <span class="link-icon">❤️</span>
+                    <span>Humane Society</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Embedded iFrame Section -->
+        <section class="video-section">
+            <h2>Watch: Pet Care Tips</h2>
+            <p>Learn essential pet care tips from experts</p>
+            <div class="iframe-container">
+                <!-- Embedded YouTube Video iFrame -->
+                <iframe 
+                    src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+                    title="Pet Care Tips Video"
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </section>
+
+        <!-- Service Details Sections (for internal links) -->
+        <section class="details-section" id="grooming-details">
+            <h3>🛁 Grooming Services Details</h3>
+            <p>Our professional grooming services include full baths with premium shampoos, breed-specific haircuts, nail trimming and filing, ear cleaning, teeth brushing, and flea/tick treatments. We use only pet-safe, hypoallergenic products.</p>
+        </section>
+
+        <section class="details-section" id="vet-details">
+            <h3>🏥 Veterinary Care Details</h3>
+            <p>Our on-site veterinary clinic is staffed by licensed veterinarians offering comprehensive care including annual wellness exams, vaccinations, dental cleaning, spay/neuter surgeries, microchipping, and emergency care services.</p>
+        </section>
+
+        <section class="details-section" id="training-details">
+            <h3>🎓 Training Program Details</h3>
+            <p>Our certified trainers offer group classes and private sessions covering basic obedience, advanced commands, agility training, behavior modification for issues like excessive barking or aggression, and specialized puppy socialization programs.</p>
+        </section>
+
+        <section class="details-section" id="boarding-details">
+            <h3>🏨 Boarding Facility Details</h3>
+            <p>Our climate-controlled boarding facility features spacious individual suites, webcam access for pet parents, daily exercise and playtime, gourmet meal options, medication administration, and 24/7 staff supervision for your peace of mind.</p>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Pawsome Pet Shop</h3>
+                <p>Making pets happy since 2010</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">index</a></li>
+                    <li><a href="content.html">Services</a></li>
+                    <li><a href="form.html">Contact</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <p>📍 123 Pet Street, Animal City</p>
+                <p>📞 (555) 123-4567</p>
+                <p>✉️ info@pawsomepetshop.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Pawsome Pet Shop. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pawsome Pet Shop - Contact Us</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐾</text></svg>">
+    <!-- Page-specific CSS -->
+    <link rel="stylesheet" href="form.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="main-header">
+        <div class="logo">
+            <span class="logo-icon">🐾</span>
+            <h1>Pawsome Pet Shop</h1>
+        </div>
+        <!-- Navigation Menu -->
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="content.html">Our Services</a></li>
+                <li><a href="form.html" class="active">Contact Us</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Page Title -->
+        <section class="page-title">
+            <h2>Contact Us</h2>
+            <p>We'd love to hear from you! Get in touch with our team.</p>
+        </section>
+
+        <!-- Contact Information Cards -->
+        <section class="contact-info-section">
+            <div class="contact-cards">
+                <div class="contact-card">
+                    <span class="card-icon">📍</span>
+                    <h3>Visit Us</h3>
+                    <p>123 Pet Street<br>Animal City, AC 12345</p>
+                </div>
+                <div class="contact-card">
+                    <span class="card-icon">📞</span>
+                    <h3>Call Us</h3>
+                    <p>(555) 123-4567<br>Mon-Sat: 9AM - 7PM</p>
+                </div>
+                <div class="contact-card">
+                    <span class="card-icon">✉️</span>
+                    <h3>Email Us</h3>
+                    <p>info@pawsomepetshop.com<br>support@pawsomepetshop.com</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Form Section -->
+        <section class="form-section">
+            <div class="form-container">
+                <h2>Pet Service Inquiry Form</h2>
+                <p class="form-description">Fill out the form below to inquire about our services, schedule an appointment, or ask any questions about your pet's needs.</p>
+
+                <!-- Form built using Table structure -->
+                <form action="#" method="POST" id="contact-form">
+                    
+                    <!-- Personal Information Fieldset -->
+                    <fieldset>
+                        <legend>Your Information</legend>
+                        <table class="form-table">
+                            <tr>
+                                <td>
+                                    <label for="first-name">First Name <span class="required">*</span></label>
+                                </td>
+                                <td>
+                                    <input type="text" id="first-name" name="first-name" required placeholder="Enter your first name">
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <label for="last-name">Last Name <span class="required">*</span></label>
+                                </td>
+                                <td>
+                                    <input type="text" id="last-name" name="last-name" required placeholder="Enter your last name">
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <label for="email">Email Address <span class="required">*</span></label>
+                                </td>
+                                <td>
+                                    <input type="email" id="email" name="email" required placeholder="Enter your email">
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <label for="phone">Phone Number</label>
+                                </td>
+                                <td>
+                                    <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567">
+                                </td>
+                            </tr>
+                        </table>
+                    </fieldset>
+
+                    <!-- Pet Information Fieldset -->
+                    <fieldset>
+                        <legend>Pet Information</legend>
+                        <table class="form-table">
+                            <tr>
+                                <td>
+                                    <label for="pet-name">Pet's Name</label>
+                                </td>
+                                <td>
+                                    <input type="text" id="pet-name" name="pet-name" placeholder="Enter your pet's name">
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <label for="pet-type">Type of Pet <span class="required">*</span></label>
+                                </td>
+                                <td>
+                                    <select id="pet-type" name="pet-type" required>
+                                        <option value="">-- Select Pet Type --</option>
+                                        <option value="dog">Dog</option>
+                                        <option value="cat">Cat</option>
+                                        <option value="bird">Bird</option>
+                                        <option value="fish">Fish</option>
+                                        <option value="hamster">Hamster / Guinea Pig</option>
+                                        <option value="rabbit">Rabbit</option>
+                                        <option value="reptile">Reptile</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <label for="pet-breed">Breed</label>
+                                </td>
+                                <td>
+                                    <input type="text" id="pet-breed" name="pet-breed" placeholder="Enter your pet's breed">
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <label for="pet-age">Pet's Age</label>
+                                </td>
+                                <td>
+                                    <select id="pet-age" name="pet-age">
+                                        <option value="">-- Select Age Range --</option>
+                                        <option value="puppy-kitten">Puppy/Kitten (0-1 year)</option>
+                                        <option value="young">Young (1-3 years)</option>
+                                        <option value="adult">Adult (3-7 years)</option>
+                                        <option value="senior">Senior (7+ years)</option>
+                                    </select>
+                                </td>
+                            </tr>
+                        </table>
+                    </fieldset>
+
+                    <!-- Service Request Fieldset -->
+                    <fieldset>
+                        <legend>Service Request</legend>
+                        <table class="form-table">
+                            <tr>
+                                <td>
+                                    <label>Services Interested In <span class="required">*</span></label>
+                                </td>
+                                <td>
+                                    <div class="checkbox-group">
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" name="services" value="grooming">
+                                            <span>Grooming</span>
+                                        </label>
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" name="services" value="veterinary">
+                                            <span>Veterinary Care</span>
+                                        </label>
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" name="services" value="training">
+                                            <span>Training</span>
+                                        </label>
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" name="services" value="boarding">
+                                            <span>Boarding</span>
+                                        </label>
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" name="services" value="products">
+                                            <span>Product Inquiry</span>
+                                        </label>
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" name="services" value="adoption">
+                                            <span>Pet Adoption</span>
+                                        </label>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <label for="preferred-date">Preferred Date</label>
+                                </td>
+                                <td>
+                                    <input type="date" id="preferred-date" name="preferred-date">
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <label>Preferred Time</label>
+                                </td>
+                                <td>
+                                    <div class="radio-group">
+                                        <label class="radio-label">
+                                            <input type="radio" name="preferred-time" value="morning">
+                                            <span>Morning (9AM-12PM)</span>
+                                        </label>
+                                        <label class="radio-label">
+                                            <input type="radio" name="preferred-time" value="afternoon">
+                                            <span>Afternoon (12PM-4PM)</span>
+                                        </label>
+                                        <label class="radio-label">
+                                            <input type="radio" name="preferred-time" value="evening">
+                                            <span>Evening (4PM-7PM)</span>
+                                        </label>
+                                    </div>
+                                </td>
+                            </tr>
+                        </table>
+                    </fieldset>
+
+                    <!-- Additional Information Fieldset -->
+                    <fieldset>
+                        <legend>Additional Information</legend>
+                        <table class="form-table">
+                            <tr>
+                                <td>
+                                    <label for="message">Message / Questions</label>
+                                </td>
+                                <td>
+                                    <textarea id="message" name="message" rows="5" placeholder="Tell us more about your inquiry or any special requirements for your pet..."></textarea>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <label for="how-heard">How did you hear about us?</label>
+                                </td>
+                                <td>
+                                    <select id="how-heard" name="how-heard">
+                                        <option value="">-- Select Option --</option>
+                                        <option value="search">Search Engine (Google, Bing)</option>
+                                        <option value="social">Social Media</option>
+                                        <option value="friend">Friend / Family Referral</option>
+                                        <option value="advertisement">Advertisement</option>
+                                        <option value="walk-by">Walked by the store</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td>
+                                    <label class="checkbox-label newsletter-checkbox">
+                                        <input type="checkbox" name="newsletter" value="yes">
+                                        <span>Subscribe to our newsletter for pet tips and exclusive offers</span>
+                                    </label>
+                                </td>
+                            </tr>
+                        </table>
+                    </fieldset>
+
+                    <!-- Submit Button -->
+                    <div class="form-actions">
+                        <button type="submit" class="submit-btn">
+                            <span>Submit Inquiry</span>
+                            <span class="btn-icon">🐾</span>
+                        </button>
+                        <button type="reset" class="reset-btn">Clear Form</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- Map Section -->
+        <section class="map-section">
+            <h2>Find Us</h2>
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.2412648718453!2d-73.98784492346177!3d40.75797657138946!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25855c6480299%3A0x55194ec5a1ae072e!2sTimes%20Square!5e0!3m2!1sen!2sus!4v1699999999999!5m2!1sen!2sus" 
+                    width="100%" 
+                    height="400" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Pawsome Pet Shop Location">
+                </iframe>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Pawsome Pet Shop</h3>
+                <p>Making pets happy since 2010</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">index</a></li>
+                    <li><a href="content.html">Services</a></li>
+                    <li><a href="form.html">Contact</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <p>📍 123 Pet Street, Animal City</p>
+                <p>📞 (555) 123-4567</p>
+                <p>✉️ info@pawsomepetshop.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Pawsome Pet Shop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Form Validation Script -->
+    <script>
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Basic validation
+            const firstName = document.getElementById('first-name').value;
+            const lastName = document.getElementById('last-name').value;
+            const email = document.getElementById('email').value;
+            const petType = document.getElementById('pet-type').value;
+            const services = document.querySelectorAll('input[name="services"]:checked');
+            
+            if (!firstName || !lastName || !email || !petType) {
+                alert('Please fill in all required fields marked with *');
+                return;
+            }
+            
+            if (services.length === 0) {
+                alert('Please select at least one service you are interested in.');
+                return;
+            }
+            
+            // If validation passes, show success message
+            alert('Thank you for your inquiry! We will get back to you within 24 hours. 🐾');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
